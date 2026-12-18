@@ -8,7 +8,6 @@ Miami, FL (Open to Remote — US) · Bilingual (English / Spanish)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cinthya-rodriguez-doctor/)
 [![Live Portfolio](https://img.shields.io/badge/Interactive_Portfolio-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://crhdez.github.io/analytics-portfolio/)
-[![Email](https://img.shields.io/badge/Email-crhdez1987%40gmail.com-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:crhdez1987@gmail.com)
 
 </div>
 
